@@ -1,0 +1,1177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="UNDERGROUND SPB — независимая афиша альтернативной музыкальной сцены Санкт-Петербурга: концерты, рейвы, панк и металкор, эмо-рэп и экспериментальные проекты. Поиск событий по жанрам, площадкам и датам.">
+  <title>UNDERGROUND SPB — концерты, рейвы и фестивали в Санкт-Петербурге</title>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="UNDERGROUND SPB">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="UNDERGROUND SPB — концерты, рейвы и фестивали в Санкт-Петербурге">
+  <meta property="og:description" content="Независимая афиша альтернативной сцены Санкт-Петербурга: находите концерты, рейвы и фестивали по жанрам, площадкам и датам.">
+  <meta property="og:image" content="assets/concert-rave.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="UNDERGROUND SPB — концерты, рейвы и фестивали в Санкт-Петербурге">
+  <meta name="twitter:description" content="Независимая афиша альтернативной сцены Санкт-Петербурга: концерты, рейвы, фестивали.">
+  <meta name="twitter:image" content="assets/concert-rave.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "UNDERGROUND SPB",
+    "description": "Независимая цифровая афиша альтернативной музыкальной сцены Санкт-Петербурга: концерты, рейвы, фестивали, каталог артистов и площадок.",
+    "areaServed": "Санкт-Петербург"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="image" href="assets/concert-rave.jpg" fetchpriority="high">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23080808'/%3E%3Crect x='6' y='14' width='20' height='4' fill='%23e32636'/%3E%3C/svg%3E">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #080808;
+      --panel: #171717;
+      --panel-2: #202020;
+      --red: #e32636;
+      --red-dark: #a81725;
+      --white: #f5f5f5;
+      --muted: #9a9a9a;
+      --muted-2: #8a8a8a;
+      --line: rgba(245,245,245,.16);
+      --max: 1280px;
+      --head: "Oswald", Impact, sans-serif;
+      --body: "Manrope", Arial, sans-serif;
+      --fs-xs: 12px;
+      --fs-sm: 13px;
+      --fs-md: 14px;
+      --fs-lg: 16px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 86px; }
+    body {
+      margin: 0; background: var(--bg); color: var(--white);
+      font-family: var(--body); line-height: 1.55; overflow-x: hidden;
+    }
+    body::before {
+      content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 10;
+      opacity: .045; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.45'/%3E%3C/svg%3E");
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 2px solid var(--red); outline-offset: 4px;
+    }
+    .container { width: min(var(--max), calc(100% - 48px)); margin-inline: auto; }
+    .eyebrow { color: var(--red); font: 600 12px var(--body); letter-spacing: .2em; text-transform: uppercase; }
+    .section { padding: 112px 0; border-top: 1px solid var(--line); }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 42px; }
+    .section-head h2 { margin: 8px 0 0; font: 600 clamp(38px, 6vw, 72px)/.98 var(--head); letter-spacing: -.02em; text-transform: uppercase; }
+    .section-head p { max-width: 420px; margin: 0; color: var(--muted); font-size: var(--fs-md); }
+    .section-number { color: var(--red); font: 500 13px var(--head); letter-spacing: .12em; }
+    .btn {
+      min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 12px;
+      padding: 0 21px; border: 1px solid var(--red); background: var(--red); color: white;
+      font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase;
+      cursor: pointer; transition: .25s ease;
+    }
+    .btn:hover { background: transparent; color: var(--white); transform: translateY(-2px); }
+    .btn:active { transform: translateY(0); }
+    .btn-outline { background: transparent; border-color: var(--line); }
+    .btn-outline:hover { border-color: var(--red); background: var(--red); }
+    .btn-ghost { background: transparent; border: 1px solid #3a3a3a; color: #ddd; }
+    .btn-ghost:hover { background: transparent; border-color: var(--red); color: #fff; transform: none; }
+    .btn-ghost.faved { border-color: var(--red); color: var(--red); }
+    .btn:disabled { opacity: .45; cursor: not-allowed; transform: none; }
+    /* HEADER */
+    .site-header {
+      position: fixed; inset: 0 0 auto; z-index: 50; border-bottom: 1px solid transparent;
+      transition: background .25s, border-color .25s;
+    }
+    .site-header.scrolled { background: rgba(8,8,8,.94); border-color: var(--line); backdrop-filter: blur(14px); }
+    .nav-wrap { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+    .logo { font: 700 23px/.9 var(--head); letter-spacing: -.02em; white-space: nowrap; }
+    .logo span { color: var(--red); }
+    .nav-links { display: flex; align-items: center; gap: clamp(15px, 2.5vw, 34px); }
+    .nav-links a { display: flex; flex-direction: column; gap: 2px; color: #cfcfcf; font-size: 11px; font-weight: 800; letter-spacing: .12em; transition: color .2s; }
+    .nav-links a .nav-sub { color: var(--muted-2); font-size: 10px; font-weight: 600; letter-spacing: .06em; text-transform: none; }
+    .nav-links a:hover { color: var(--red); }
+    .nav-links a.active { color: var(--red); }
+    .nav-links a.active .nav-sub { color: #d6d6d6; }
+    .nav-cta { min-height: 40px; padding-inline: 16px; font-size: 10px; }
+    .menu-toggle { display: none; border: 1px solid var(--line); color: white; background: transparent; width: 42px; height: 42px; cursor: pointer; }
+    .nav-close { display: none; }
+    /* HERO */
+    .hero {
+      min-height: 760px; min-height: min(820px, 100svh); display: flex; align-items: center; position: relative;
+      isolation: isolate; overflow: hidden; padding: 130px 0 64px;
+      background: #111;
+    }
+    .hero::before {
+      content: ""; position: absolute; inset: 0; z-index: -2;
+      background:
+        radial-gradient(55% 70% at 88% 10%, rgba(227,38,54,.30), transparent 62%),
+        radial-gradient(42% 55% at 6% 96%, rgba(227,38,54,.14), transparent 65%),
+        linear-gradient(90deg, rgba(8,8,8,.97) 0%, rgba(8,8,8,.78) 48%, rgba(8,8,8,.38) 100%),
+        linear-gradient(0deg, #080808 0%, transparent 35%),
+        url("assets/concert-rave.jpg") center/cover;
+      background-color: #171717;
+    }
+    .hero::after {
+      content: ""; position: absolute; inset: 0; z-index: -1; opacity: .18;
+      background: repeating-linear-gradient(0deg, transparent 0 79px, rgba(255,255,255,.12) 80px);
+    }
+    .hero-content { max-width: 920px; }
+    .hero-kicker {
+      display: inline-flex; align-items: center; gap: 12px; padding: 9px 16px;
+      border: 1px solid rgba(227,38,54,.45); background: rgba(227,38,54,.08);
+      color: #e6e6e6; font-size: 11px; font-weight: 800; letter-spacing: .22em; text-transform: uppercase;
+    }
+    .hero-kicker::before {
+      content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--red);
+      box-shadow: 0 0 0 0 rgba(227,38,54,.55); animation: hero-pulse 2.4s infinite;
+    }
+    @keyframes hero-pulse {
+      0% { box-shadow: 0 0 0 0 rgba(227,38,54,.55); }
+      70% { box-shadow: 0 0 0 9px rgba(227,38,54,0); }
+      100% { box-shadow: 0 0 0 0 rgba(227,38,54,0); }
+    }
+    .hero h1 { margin: 26px 0 10px; font: 700 clamp(76px, 13vw, 172px)/.78 var(--head); letter-spacing: -.045em; text-transform: uppercase; }
+    .hero h1 span {
+      display: block;
+      background: linear-gradient(120deg, #ff5563 0%, var(--red) 45%, var(--red-dark) 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      filter: drop-shadow(0 0 34px rgba(227,38,54,.28));
+    }
+    .hero-slogan {
+      display: inline-block; max-width: 620px; margin: 30px 0 14px; padding-left: 18px;
+      border-left: 3px solid var(--red);
+      font: 600 clamp(17px, 2vw, 24px)/1.2 var(--head); letter-spacing: .07em;
+    }
+    .hero-copy { max-width: 470px; margin: 0; color: #b8b8b8; font-size: 14px; line-height: 1.7; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px; }
+    .hero-actions .btn { min-height: 54px; padding: 0 28px; position: relative; overflow: hidden; }
+    .hero-actions .btn > span { display: inline-block; transition: transform .25s ease; }
+    .hero-actions .btn:hover > span { transform: translate(3px, 3px); }
+    .hero-actions .btn::after {
+      content: ""; position: absolute; top: 0; bottom: 0; left: -80%; width: 45%;
+      background: linear-gradient(100deg, transparent, rgba(255,255,255,.22), transparent);
+      transform: skewX(-18deg); transition: left .5s ease;
+    }
+    .hero-actions .btn:hover::after { left: 130%; }
+    /* Компактный блок ближайших событий в Hero */
+    .hero-upcoming { margin-top: 34px; padding-top: 20px; border-top: 1px solid rgba(245,245,245,.14); }
+    .hero-upcoming-title { color: var(--red); font-size: 12px; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; }
+    .hero-upcoming-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    .upcoming-pill {
+      display: inline-flex; align-items: center; gap: 10px; padding: 10px 15px;
+      border: 1px solid rgba(227,38,54,.5); background: rgba(23,23,23,.85);
+      font-size: var(--fs-sm); color: #e6e6e6; transition: border-color .2s, background .2s, color .2s;
+    }
+    .upcoming-pill b { color: #fff; font-family: var(--head); font-weight: 600; letter-spacing: .04em; }
+    .upcoming-pill .pill-date { color: #ff6a75; font-weight: 800; font-size: 12px; letter-spacing: .08em; }
+    .upcoming-pill:hover, .upcoming-pill:focus-visible { border-color: var(--red); background: rgba(227,38,54,.14); color: #fff; }
+    .upcoming-hint { margin: 10px 0 0; color: var(--muted); font-size: var(--fs-xs); }
+    .hero-meta {
+      display: flex; gap: 34px; flex-wrap: wrap; margin-top: 40px;
+      color: #a0a0a0; font: 500 11px var(--body); letter-spacing: .13em; text-transform: uppercase;
+    }
+    .hero-meta > div { position: relative; padding-left: 14px; }
+    .hero-meta > div::before { content: ""; position: absolute; left: 0; top: 4px; width: 5px; height: 5px; background: var(--red); }
+    .hero-meta strong { display: block; color: white; font: 500 20px var(--head); margin-bottom: 3px; }
+    /* Каскадное появление контента героя при загрузке */
+    .hero-content > * { animation: hero-rise .8s ease backwards; }
+    .hero-content > *:nth-child(2) { animation-delay: .08s; }
+    .hero-content > *:nth-child(3) { animation-delay: .16s; }
+    .hero-content > *:nth-child(4) { animation-delay: .24s; }
+    .hero-content > *:nth-child(5) { animation-delay: .32s; }
+    .hero-content > *:nth-child(6) { animation-delay: .40s; }
+    .hero-content > *:nth-child(7) { animation-delay: .48s; }
+    @keyframes hero-rise {
+      from { opacity: 0; transform: translateY(26px); }
+      to { opacity: 1; transform: none; }
+    }
+    .scroll-cue {
+      position: absolute; right: max(24px, calc((100vw - var(--max))/2)); bottom: 54px;
+      writing-mode: vertical-rl; color: #aaa; font-size: 10px; letter-spacing: .2em; transition: color .25s;
+    }
+    .scroll-cue::after {
+      content: ""; display: inline-block; width: 1px; height: 48px; background: var(--red); margin-top: 14px;
+      animation: scroll-line 2s ease-in-out infinite;
+    }
+    @keyframes scroll-line {
+      0%, 100% { transform: scaleY(1); opacity: 1; }
+      50% { transform: scaleY(.55); opacity: .5; }
+    }
+    .scroll-cue:hover { color: var(--red); }
+    /* EVENTS + FILTERS */
+    .filters {
+      display: grid; grid-template-columns: repeat(4, minmax(0,1fr));
+      gap: 10px; padding: 14px; background: var(--panel); border: 1px solid var(--line); margin-bottom: 28px;
+    }
+    .field { min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+    .field-wide { grid-column: span 2; }
+    .field label { color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    .field input, .field select {
+      width: 100%; min-height: 44px; padding: 0 13px; color: white; background: #0d0d0d;
+      border: 1px solid #333; border-radius: 0; font-size: 13px;
+    }
+    .field input::placeholder { color: #777; }
+    .filter-actions { display: flex; align-items: end; justify-content: flex-end; grid-column: span 2; }
+    .filter-actions .btn { min-height: 44px; white-space: nowrap; padding-inline: 14px; }
+    .genre-chips { display: flex; flex-wrap: wrap; gap: 7px; margin: 0 0 14px; }
+    .chip { position: relative; display: inline-flex; align-items: center; gap: 7px; padding: 8px 13px; border: 1px solid #383838; background: transparent; color: #aaa; font-size: 10px; font-weight: 800; letter-spacing: .1em; cursor: pointer; transition: .2s; }
+    .chip:hover { color: white; border-color: var(--red); }
+    .chip.active { color: white; border-color: var(--red); background: linear-gradient(135deg, var(--red), var(--red-dark)); box-shadow: 0 0 16px rgba(227,38,54,.32); }
+    .chip-count { min-width: 17px; padding: 1px 5px; border-radius: 999px; background: rgba(255,255,255,.1); color: #ddd; font-size: 9px; text-align: center; }
+    .chip.active .chip-count { background: rgba(0,0,0,.28); color: #fff; }
+    .results-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 20px; }
+    .results-count { color: #bbb; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+    .results-count b { color: var(--red); font-weight: 800; }
+    .sort-chips { display: flex; flex-wrap: wrap; gap: 7px; }
+    .sort-chips .nav-sub { color: var(--muted-2); font-weight: 600; letter-spacing: .04em; text-transform: none; }
+    .events-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    /* Карточка мероприятия */
+    .event-card { min-width: 0; display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--line); transition: transform .25s, border-color .25s; }
+    .event-card:hover { transform: translateY(-5px); border-color: rgba(227,38,54,.7); }
+    .event-poster { position: relative; height: 205px; overflow: hidden; background: #262626; }
+    .event-poster img { width: 100%; height: 100%; object-fit: cover; display: block; filter: saturate(.65); transition: transform .5s; }
+    .event-card:hover .event-poster img { transform: scale(1.05); }
+    .event-poster::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,.68), transparent 65%); pointer-events: none; }
+    .event-date-badge {
+      position: absolute; z-index: 1; top: 13px; left: 13px; padding: 8px 11px;
+      background: var(--red); color: #fff; text-align: center; font-family: var(--head); line-height: 1;
+      box-shadow: 0 6px 18px rgba(0,0,0,.45);
+    }
+    .event-date-badge .d { display: block; font-size: 24px; font-weight: 700; }
+    .event-date-badge .m { display: block; margin-top: 3px; font-size: 11px; font-weight: 600; letter-spacing: .14em; }
+    .demo-tag { position: absolute; z-index: 1; top: 13px; right: 13px; padding: 6px 9px; color: white; background: rgba(168,23,37,.92); font-size: 10px; font-weight: 800; letter-spacing: .13em; }
+    .poster-index { position: absolute; z-index: 1; right: 14px; bottom: 10px; font: 500 35px var(--head); color: white; }
+    .event-body { display: flex; flex-direction: column; flex: 1; padding: 19px; }
+    .event-genre { color: #ff6a75; font-size: var(--fs-xs); font-weight: 800; letter-spacing: .16em; }
+    .event-body h3 { margin: 5px 0 4px; font: 600 24px/1.1 var(--head); text-transform: uppercase; }
+    .event-artist { margin: 0 0 10px; font-size: var(--fs-sm); color: #c9c9c9; }
+    .event-artist strong { color: #fff; font-size: var(--fs-lg); letter-spacing: .02em; }
+    .event-venue { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; font-size: var(--fs-sm); color: #ddd; overflow-wrap: anywhere; }
+    .event-venue .lbl { color: var(--muted-2); }
+    .event-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 11px; }
+    .event-chip { padding: 4px 9px; border: 1px solid #454545; font-size: var(--fs-xs); color: #e3e3e3; }
+    .event-price { margin-top: 11px; font-size: var(--fs-sm); font-weight: 800; letter-spacing: .04em; }
+    .event-price.known { color: var(--red); }
+    .event-price.none { color: var(--muted-2); font-weight: 600; }
+    .event-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 15px; border-top: 1px solid var(--line); }
+    .event-actions .btn { min-height: 38px; padding: 0 13px; font-size: 10px; }
+    .event-actions .spacer { flex: 1; }
+    .empty-state { display: none; padding: 55px 20px; border: 1px dashed #444; color: #bbb; text-align: center; }
+    .empty-state.show { display: block; }
+    .empty-state h3 { margin: 0; font: 500 28px var(--head); letter-spacing: .06em; text-transform: uppercase; color: #ddd; }
+    .empty-state p { margin: 12px auto 0; max-width: 460px; font-size: 14px; }
+    .empty-state .btn { margin-top: 18px; }
+    .events-note { margin-top: 22px; color: #999; font-size: 12px; }
+    /* GENRES */
+    .genres-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+    .genre-card {
+      min-height: 270px; position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: end;
+      padding: 20px; border: 1px solid var(--line); background: linear-gradient(145deg, #292929, #101010);
+      text-align: left; color: white; cursor: pointer; isolation: isolate; transition: border-color .25s, transform .25s;
+    }
+    .genre-card::before { content: attr(data-symbol); position: absolute; z-index: -1; top: -24px; right: -8px; color: rgba(227,38,54,.16); font: 700 160px/.9 var(--head); }
+    .genre-card::after { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(0deg, #090909 0%, transparent 80%); }
+    .genre-card:hover { border-color: var(--red); transform: translateY(-5px); }
+    .genre-card .genre-no { color: var(--red); font-size: 11px; letter-spacing: .15em; }
+    .genre-card strong { margin: 9px 0; font: 600 27px/1 var(--head); }
+    .genre-card small { color: #bbb; font-size: 12px; line-height: 1.5; }
+    .genre-card em { margin-top: 16px; color: #888; font-size: 11px; font-style: normal; }
+    /* ARTISTS */
+    .artists-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .artist-card { position: relative; min-height: 230px; overflow: hidden; background: #1d1d1d; border: 1px solid var(--line); }
+    .artist-noimg { background: linear-gradient(145deg, #242424, #101010), repeating-linear-gradient(-45deg, rgba(227,38,54,.05) 0 14px, transparent 14px 28px); }
+    .artist-letter { position: absolute; inset: 0; display: grid; place-items: center; font: 700 130px var(--head); color: rgba(227,38,54,.14); transition: color .3s; }
+    .artist-card:hover .artist-letter { color: rgba(227,38,54,.26); }
+    .artist-info { position: absolute; z-index: 1; left: 17px; right: 17px; bottom: 15px; }
+    .artist-info h3 { margin: 0; font: 600 25px/1 var(--head); text-transform: uppercase; }
+    .artist-info p { margin: 7px 0 0; color: #c3c3c3; font-size: 12px; }
+    .artist-info .artist-desc { max-height: 0; opacity: 0; overflow: hidden; transition: .3s; color: #ddd; font-size: 12px; }
+    .artist-card:hover .artist-desc, .artist-card:focus-within .artist-desc { max-height: 60px; opacity: 1; }
+    .catalog-note { color: #999; font-size: 12px; margin-top: 20px; }
+    /* VENUES */
+    .venues-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+    .venue-card { border: 1px solid var(--line); background: var(--panel); }
+    .venue-image { position: relative; height: 140px; background: #292929; overflow: hidden; }
+    .venue-image img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(.7); transition: .4s; }
+    .venue-card:hover img { transform: scale(1.06); filter: grayscale(0); }
+    .venue-text { padding: 15px; }
+    .venue-text h3 { margin: 0 0 6px; font: 500 22px var(--head); text-transform: uppercase; }
+    .venue-text p { margin: 0; color: #aaa; font-size: 12px; }
+    /* ABOUT */
+    .about-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+    .about-visual { min-height: 420px; position: relative; background: #202020; overflow: hidden; }
+    .about-visual img { width: 100%; height: 100%; min-height: 420px; object-fit: cover; filter: grayscale(.65); }
+    .about-stamp { position: absolute; right: 20px; bottom: 20px; padding: 16px; background: var(--red); font: 600 22px/1 var(--head); }
+    .about-copy h2 { margin: 13px 0 24px; font: 600 clamp(42px, 6vw, 76px)/.94 var(--head); }
+    .about-copy h2 span { color: var(--red); }
+    .about-copy p { max-width: 550px; color: #b5b5b5; font-size: 14px; line-height: 1.9; }
+    .about-signature { margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--red); font-size: 11px; font-weight: 800; letter-spacing: .15em; }
+    /* CONTACTS */
+    .contacts-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .contact-card { padding: 24px; border: 1px solid var(--line); background: var(--panel); }
+    .contact-card h3 { margin: 0 0 8px; font: 500 22px var(--head); text-transform: uppercase; }
+    .contact-card p { margin: 0; color: #aaa; font-size: 14px; }
+    /* FOOTER */
+    footer { padding: 54px 0 25px; border-top: 1px solid var(--line); background: #050505; }
+    .footer-main { display: flex; justify-content: space-between; gap: 40px; padding-bottom: 45px; }
+    .footer-brand p { max-width: 260px; color: #888; font-size: 12px; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 24px; align-items: start; }
+    .footer-links a { color: #b5b5b5; font-size: 11px; font-weight: 800; letter-spacing: .12em; }
+    .footer-links a:hover { color: var(--red); }
+    .footer-bottom { display: flex; justify-content: space-between; gap: 15px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted-2); font-size: var(--fs-xs); letter-spacing: .08em; text-transform: uppercase; }
+    .footer-bottom a:hover { color: var(--red); }
+    .footer-social { display: flex; flex-direction: column; gap: 8px; max-width: 280px; }
+    .footer-social-note { color: var(--muted); font-size: var(--fs-xs); line-height: 1.6; }
+    /* MODAL */
+    .modal-overlay {
+      position: fixed; inset: 0; z-index: 100; display: none; align-items: center; justify-content: center;
+      padding: 24px; background: rgba(0,0,0,.8); backdrop-filter: blur(6px);
+    }
+    .modal-overlay.open { display: flex; }
+    .modal { width: min(640px, 100%); max-height: 88vh; overflow: auto; background: var(--panel); border: 1px solid #3a3a3a; box-shadow: 0 24px 70px rgba(0,0,0,.6); }
+    .modal-head { display: flex; justify-content: space-between; align-items: start; gap: 16px; padding: 20px 24px; border-bottom: 1px solid var(--line); }
+    .modal-head .demo-line { color: var(--red); font-size: 11px; font-weight: 800; letter-spacing: .16em; }
+    .modal-head h3 { margin: 4px 0 0; font: 600 28px/1.1 var(--head); text-transform: uppercase; }
+    .modal-close { flex-shrink: 0; width: 40px; height: 40px; border: 1px solid var(--line); background: transparent; color: #ddd; font-size: 20px; cursor: pointer; transition: .2s; }
+    .modal-close:hover { border-color: var(--red); color: var(--red); }
+    .modal-body { padding: 22px 24px; display: grid; gap: 11px; font-size: 14px; }
+    .modal-row { display: grid; grid-template-columns: 150px 1fr; gap: 12px; }
+    .modal-row .term { color: var(--muted-2); font-size: var(--fs-xs); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding-top: 2px; }
+    .modal-row .value { color: #eee; }
+    .modal-desc { margin: 6px 0 0; color: #c5c5c5; font-size: 14px; line-height: 1.7; }
+    .modal-note { margin: 4px 0 0; padding: 10px 12px; border: 1px solid rgba(227,38,54,.4); background: rgba(227,38,54,.07); color: #e6e6e6; font-size: 13px; }
+    .modal-actions { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 24px 22px; }
+    .modal-actions .btn { min-height: 42px; padding: 0 16px; font-size: 10px; }
+    .report-box { margin: 0 24px 24px; padding: 16px; border: 1px dashed #4a4a4a; display: grid; gap: 10px; font-size: 13px; color: #bbb; }
+    .report-box p { margin: 0; }
+    .report-box textarea { width: 100%; padding: 10px; color: #eee; background: #0d0d0d; border: 1px solid #333; font-size: 13px; resize: vertical; }
+    /* TOAST */
+    .toast {
+      position: fixed; left: 50%; bottom: 26px; transform: translateX(-50%); z-index: 120;
+      max-width: min(90vw, 480px); padding: 12px 20px; background: var(--red); color: #fff;
+      font-size: 13px; font-weight: 700; opacity: 0; pointer-events: none; transition: opacity .3s;
+    }
+    .toast.show { opacity: 1; }
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity .65s ease, transform .65s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+    /* Резервная заглушка, если изображение не загрузилось */
+    .img-fallback { background: linear-gradient(135deg, #262626, #171717), repeating-linear-gradient(45deg, rgba(227,38,54,.06) 0 12px, transparent 12px 24px); }
+    .img-fallback::before { content: "♪"; position: absolute; inset: 0; display: grid; place-items: center; font: 700 56px var(--head); color: rgba(227,38,54,.35); }
+    @media (max-width: 1000px) {
+      .nav-links { gap: 14px; }
+      .nav-links a { font-size: 10px; }
+      .nav-links a .nav-sub { display: none; }
+      .events-grid { grid-template-columns: repeat(2, 1fr); }
+      .genres-grid { grid-template-columns: repeat(3, 1fr); }
+      .venues-grid { grid-template-columns: repeat(3, 1fr); }
+      .artists-grid { grid-template-columns: repeat(3, 1fr); }
+      .filters { grid-template-columns: repeat(2, minmax(0,1fr)); }
+      .contacts-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 700px) {
+      .container { width: min(100% - 32px, var(--max)); }
+      .section { padding: 78px 0; }
+      .section-head { display: block; margin-bottom: 28px; }
+      .section-head p { margin-top: 13px; }
+      .nav-wrap { min-height: 66px; }
+      .menu-toggle { display: inline-grid; place-items: center; }
+      .nav-cta { display: none; }
+      .nav-links {
+        display: none; position: absolute; top: 66px; left: 0; right: 0; padding: 18px 24px 24px;
+        background: rgba(8,8,8,.98); border-bottom: 1px solid var(--line); flex-direction: column; align-items: stretch; gap: 0;
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 12px; flex-direction: row; justify-content: space-between; align-items: baseline; }
+      .nav-links a .nav-sub { display: inline; }
+      .nav-close { display: block; margin: 0 0 6px; padding: 0 0 12px; border: 0; border-bottom: 1px solid var(--line); background: none; color: #bbb; font: 800 12px var(--body); letter-spacing: .14em; text-transform: uppercase; text-align: left; cursor: pointer; }
+      .modal { width: 100%; max-height: 92vh; }
+      .modal-overlay { padding: 10px; }
+      .hero { min-height: 760px; min-height: 94svh; }
+      .hero h1 { font-size: clamp(68px, 18vw, 115px); }
+      .hero-meta { margin-top: 36px; gap: 22px; }
+      .scroll-cue { display: none; }
+      .filters { grid-template-columns: 1fr; }
+      .field-wide, .filter-actions { grid-column: auto; }
+      .filter-actions .btn { width: 100%; }
+      .events-grid { grid-template-columns: 1fr; }
+      .event-poster { height: 220px; }
+      .results-bar { flex-direction: column; align-items: stretch; }
+      .sort-chips { gap: 6px; }
+      .chip { padding: 9px 12px; }
+      .genres-grid { grid-template-columns: repeat(2, 1fr); }
+      .genre-card { min-height: 225px; padding: 15px; }
+      .genre-card strong { font-size: 23px; }
+      .artists-grid { grid-template-columns: repeat(2, 1fr); }
+      .artist-card { min-height: 205px; }
+      .venues-grid { grid-template-columns: repeat(2, 1fr); }
+      .about-layout { grid-template-columns: 1fr; gap: 30px; }
+      .about-visual, .about-visual img { min-height: 290px; }
+      .modal-row { grid-template-columns: 1fr; gap: 2px; }
+      .footer-main, .footer-bottom { flex-direction: column; }
+      .footer-links { gap: 16px; }
+    }
+    @media (max-width: 390px) {
+      .genres-grid, .artists-grid, .venues-grid { grid-template-columns: 1fr; }
+      .artist-card { min-height: 250px; }
+      .hero-actions .btn { width: 100%; }
+      .event-actions .btn { flex: 1; }
+      .upcoming-pill { width: 100%; flex-wrap: wrap; }
+      .chip { padding: 10px 12px; }
+      .sort-chips { width: 100%; }
+      .sort-chips .chip { flex: 1; justify-content: center; }
+      .hero-upcoming-row { flex-direction: column; }
+      .modal-actions .btn { flex: 1 1 auto; }
+      .event-body h3, .upcoming-pill b { overflow-wrap: anywhere; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="logo" href="#top" aria-label="UNDERGROUND SPB — на главную">UNDERGROUND<span>.</span>SPB</a>
+      <nav class="nav-links" id="mainNav" aria-label="Основная навигация">
+        <button class="nav-close" id="navClose" type="button">Закрыть меню ×</button>
+        <a href="#events">EVENTS <span class="nav-sub">Мероприятия</span></a>
+        <a href="#genres">GENRES <span class="nav-sub">Жанры</span></a>
+        <a href="#artists">ARTISTS <span class="nav-sub">Артисты</span></a>
+        <a href="#venues">VENUES <span class="nav-sub">Площадки</span></a>
+        <a href="#about">ABOUT <span class="nav-sub">О проекте</span></a>
+        <a href="#contacts">CONTACTS <span class="nav-sub">Контакты</span></a>
+      </nav>
+      <a class="btn nav-cta" href="#events">FIND EVENT <span>↗</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="container hero-content">
+        <div class="hero-kicker">INDEPENDENT MUSIC CULTURE / SAINT PETERSBURG</div>
+        <h1 id="heroTitle">UNDERGROUND<span>SPB</span></h1>
+        <p class="hero-slogan">ТВОЯ МУЗЫКА. ТВОЙ ГОРОД. ТВОЙ АНДЕГРАУНД.</p>
+        <p class="hero-copy">Концерты, рейвы и фестивали Санкт-Петербурга. Находи события. Открывай артистов. Живи музыкой.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#events">EXPLORE EVENTS <span>↘</span></a>
+          <a class="btn btn-outline" href="#artists">DISCOVER ARTISTS</a>
+        </div>
+        <div class="hero-upcoming" aria-label="Ближайшие демонстрационные события">
+          <div class="hero-upcoming-title">Ближайшие события</div>
+          <div class="hero-upcoming-row" id="heroUpcomingRow"></div>
+        </div>
+        <div class="hero-meta">
+          <div><strong>05</strong> MUSIC DIRECTIONS</div>
+          <div><strong>12</strong> ARTISTS IN CATALOG</div>
+          <div><strong>SPB</strong> RUSSIA / 59°N</div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#events">SCROLL TO EXPLORE</a>
+    </section>
+
+    <!-- EVENTS -->
+    <section class="section" id="events">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><div class="section-number">01 / THE LINEUP</div><h2>UPCOMING EVENTS</h2></div>
+          <p>Ближайшие музыкальные события Санкт-Петербурга. Сейчас здесь размещены демонстрационные карточки — не реальные анонсы.</p>
+        </div>
+
+        <div class="filters reveal" aria-label="Поиск и фильтрация мероприятий">
+          <div class="field field-wide"><label for="eventSearch">Поиск</label><input id="eventSearch" type="search" placeholder="Название, артист, площадка, жанр, дата..."></div>
+          <div class="field"><label for="genreSelect">Жанр</label><select id="genreSelect">
+            <option value="ALL">Все жанры</option><option value="RAVE">RAVE</option><option value="PUNK">PUNK</option>
+            <option value="METALCORE">METALCORE</option><option value="LYRICAL / EMO RAP">LYRICAL / EMO RAP</option><option value="ALTERNATIVE">ALTERNATIVE</option>
+          </select></div>
+          <div class="field"><label for="ageSelect">Возраст</label><select id="ageSelect">
+            <option value="ALL">Любой</option><option value="16+">16+</option><option value="18+">18+</option>
+          </select></div>
+          <div class="field"><label for="dateFrom">Дата с</label><input id="dateFrom" type="date"></div>
+          <div class="field"><label for="dateTo">Дата по</label><input id="dateTo" type="date"></div>
+          <div class="field"><label for="venueSelect">Площадка</label><select id="venueSelect"><option value="ALL">Все площадки</option></select></div>
+          <div class="field"><label for="artistSelect">Исполнитель</label><select id="artistSelect"><option value="ALL">Все исполнители</option></select></div>
+          <div class="field"><label for="priceSelect">Стоимость</label><select id="priceSelect">
+            <option value="ANY">Любая</option><option value="KNOWN">Указана в данных</option>
+          </select></div>
+          <div class="field"><label for="sortSelect">Сортировка</label><select id="sortSelect">
+            <option value="soon">Сначала ближайшие</option><option value="late">Сначала поздние</option><option value="name">По названию</option>
+          </select></div>
+          <div class="filter-actions"><button class="btn btn-outline" id="resetFilters" type="button">СБРОСИТЬ ФИЛЬТРЫ ↺</button></div>
+        </div>
+        <div class="genre-chips reveal" aria-label="Быстрый фильтр по жанру">
+          <button class="chip active" data-genre="ALL" type="button">ВСЕ</button>
+          <button class="chip" data-genre="RAVE" type="button">RAVE</button>
+          <button class="chip" data-genre="PUNK" type="button">PUNK</button>
+          <button class="chip" data-genre="METALCORE" type="button">METALCORE</button>
+          <button class="chip" data-genre="LYRICAL / EMO RAP" type="button">LYRICAL / EMO RAP</button>
+          <button class="chip" data-genre="ALTERNATIVE" type="button">ALTERNATIVE</button>
+        </div>
+        <div class="results-bar reveal" aria-label="Сортировка и количество найденных событий">
+          <div class="results-count" id="resultsCount" aria-live="polite"></div>
+          <div class="sort-chips" role="group" aria-label="Сортировка мероприятий">
+            <button class="chip sort-chip" data-sort="soon" type="button">SOONEST <span class="nav-sub">ближайшие</span></button>
+            <button class="chip sort-chip" data-sort="late" type="button">LATEST <span class="nav-sub">поздние</span></button>
+            <button class="chip sort-chip" data-sort="name" type="button">A–Z <span class="nav-sub">по алфавиту</span></button>
+          </div>
+        </div>
+        <div class="events-grid" id="eventsGrid" aria-live="polite"></div>
+        <div class="empty-state" id="emptyState">
+          <h3>Ничего не найдено</h3>
+          <p>По заданным условиям мероприятий нет. Попробуйте изменить поисковый запрос или сбросить фильтры.</p>
+          <button class="btn btn-outline" id="emptyReset" type="button">СБРОСИТЬ ФИЛЬТРЫ ↺</button>
+        </div>
+        <p class="events-note">* Все карточки помечены DEMO EVENT. Даты, время и площадки используются только как макетные данные. Стоимость билетов и ссылки на покупку не предоставлены.</p>
+      </div>
+    </section>
+
+    <!-- GENRES -->
+    <section class="section" id="genres">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><div class="section-number">02 / SOUND &amp; IDENTITY</div><h2>SELECT YOUR SOUND</h2></div>
+          <p>Пять направлений альтернативной сцены. Выбери жанр, чтобы посмотреть соответствующие демонстрационные события.</p>
+        </div>
+        <div class="genres-grid">
+          <button class="genre-card reveal" data-genre="RAVE" data-symbol="R" type="button"><span class="genre-no">01 / ELECTRONIC</span><strong>RAVE</strong><small>Техно, электронная музыка и клубная энергия.</small><em>EXPLORE GENRE ↗</em></button>
+          <button class="genre-card reveal" data-genre="PUNK" data-symbol="P" type="button"><span class="genre-no">02 / RAW ENERGY</span><strong>PUNK</strong><small>Панк-рок, хардкор-панк и независимый звук.</small><em>EXPLORE GENRE ↗</em></button>
+          <button class="genre-card reveal" data-genre="METALCORE" data-symbol="M" type="button"><span class="genre-no">03 / HEAVY</span><strong>METALCORE</strong><small>Тяжёлые риффы, пост-хардкор и мощный вокал.</small><em>EXPLORE GENRE ↗</em></button>
+          <button class="genre-card reveal" data-genre="LYRICAL / EMO RAP" data-symbol="L" type="button"><span class="genre-no">04 / EMOTIONAL</span><strong>LYRICAL / EMO RAP</strong><small>Лиричный рэп, эмо-рэп и меланхоличный хип-хоп.</small><em>EXPLORE GENRE ↗</em></button>
+          <button class="genre-card reveal" data-genre="ALTERNATIVE" data-symbol="A" type="button"><span class="genre-no">05 / EXPERIMENTAL</span><strong>ALTERNATIVE</strong><small>Эксперименты, гибридные стили и новая сцена.</small><em>EXPLORE GENRE ↗</em></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARTISTS -->
+    <section class="section" id="artists">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><div class="section-number">03 / PEOPLE BEHIND THE SOUND</div><h2>UNDERGROUND ARTISTS</h2></div>
+          <p>Каталог артистов для знакомства с разными сторонами современной альтернативной сцены. Присутствие в каталоге не означает анонс концерта.</p>
+        </div>
+        <div class="artists-grid">
+          <article class="artist-card reveal artist-noimg" tabindex="0"><div class="artist-letter" aria-hidden="true">A</div><div class="artist-info"><h3>AMATORY</h3><p>METALCORE / ALTERNATIVE</p><p class="artist-desc">Представитель тяжёлой альтернативной сцены.</p></div></article>
+          <article class="artist-card reveal artist-noimg" tabindex="0"><div class="artist-letter" aria-hidden="true">D</div><div class="artist-info"><h3>DEXDBELL</h3><p>ALTERNATIVE</p><p class="artist-desc">Артист из подборки современной независимой сцены.</p></div></article>
+          <article class="artist-card reveal artist-noimg" tabindex="0"><div class="artist-letter" aria-hidden="true">К</div><div class="artist-info"><h3>КИШЛАК</h3><p>ALTERNATIVE / PUNK</p><p class="artist-desc">Альтернативное звучание и эмоциональная подача.</p></div></article>
+          <article class="artist-card reveal artist-noimg" tabindex="0"><div class="artist-letter" aria-hidden="true">a</div><div class="artist-info"><h3>aikko</h3><p>LYRICAL / EMO RAP</p><p class="artist-desc">Лирическая и эмоциональная сторона хип-хопа.</p></div></article>
+          <article class="artist-card reveal artist-noimg" tabindex="0"><div class="artist-letter" aria-hidden="true">L</div><div class="artist-info"><h3>LIDA</h3><p>RAVE / ELECTRONIC</p><p class="artist-desc">Электронная музыка и клубная эстетика.</p></div></article>
+          <article class="artist-card reveal artist-noimg" tabindex="0"><div class="artist-letter" aria-hidden="true">C</div><div class="artist-info"><h3>CMH</h3><p>ALTERNATIVE</p><p class="artist-desc">Артист из пользовательского списка проекта.</p></div></article>
+          <article class="artist-card reveal artist-noimg" tabindex="0"><div class="artist-letter" aria-hidden="true">B</div><div class="artist-info"><h3>BAMBLE BEEZY</h3><p>HIP-HOP / ALTERNATIVE</p><p class="artist-desc">Хип-хоп-направление в каталоге проекта.</p></div></article>
+          <article class="artist-card reveal artist-noimg" tabindex="0"><div class="artist-letter" aria-hidden="true">Л</div><div class="artist-info"><h3>ЛСП</h3><p>ALTERNATIVE / HIP-HOP</p><p class="artist-desc">Артист на пересечении хип-хопа и альтернативной поп-музыки.</p></div></article>
+          <article class="artist-card reveal artist-noimg" tabindex="0"><div class="artist-letter" aria-hidden="true">R</div><div class="artist-info"><h3>RAM</h3><p>ALTERNATIVE</p><p class="artist-desc">Имя включено в каталог без неподтверждённых биографических деталей.</p></div></article>
+          <article class="artist-card reveal artist-noimg" tabindex="0"><div class="artist-letter" aria-hidden="true">Д</div><div class="artist-info"><h3>ДЕТИ RAVE</h3><p>RAVE / ELECTRONIC</p><p class="artist-desc">Электронное направление и рейв-культура.</p></div></article>
+          <article class="artist-card reveal artist-noimg" tabindex="0"><div class="artist-letter" aria-hidden="true">G</div><div class="artist-info"><h3>GONE.FLUDD</h3><p>HIP-HOP / ALTERNATIVE</p><p class="artist-desc">Артист из каталога проекта.</p></div></article>
+          <article class="artist-card reveal artist-noimg" tabindex="0"><div class="artist-letter" aria-hidden="true">К</div><div class="artist-info"><h3>КУОК</h3><p>ALTERNATIVE / ELECTRONIC</p><p class="artist-desc">Экспериментальная сторона современной сцены.</p></div></article>
+        </div>
+        <p class="catalog-note">* Жанровые подписи носят ориентировочный характер. Каталог не является подтверждением выступлений или официальной биографией. Официальных фотографий артистов в проекте нет, поэтому используются буквенные заглушки — это честнее общих стоковых снимков.</p>
+      </div>
+    </section>
+
+    <!-- VENUES -->
+    <section class="section" id="venues">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><div class="section-number">04 / PLACES &amp; SPACES</div><h2>VENUES OF SPB</h2></div>
+          <p>Примеры концертных площадок, связанных с музыкальной жизнью города. Актуальный статус и расписание необходимо проверять отдельно.</p>
+        </div>
+        <div class="venues-grid">
+          <article class="venue-card reveal"><div class="venue-image"><img src="assets/concert-rave.jpg" alt="Сценический свет крупного концертного зала, стилизованное изображение" loading="lazy" onerror="this.remove(); this.parentElement.classList.add('img-fallback')"></div><div class="venue-text"><h3>A2 GREEN CONCERT</h3><p>Крупная концертная площадка, принимающая рок- и альтернативные туры.</p></div></article>
+          <article class="venue-card reveal"><div class="venue-image"><img src="assets/concert-metal.jpg" alt="Фестивальная сцена с толпой, стилизованное изображение" loading="lazy" onerror="this.remove(); this.parentElement.classList.add('img-fallback')"></div><div class="venue-text"><h3>AURORA</h3><p>Aurora Concert Hall — камерный зал в центре города с сильной альтернативной афишей.</p></div></article>
+          <article class="venue-card reveal"><div class="venue-image"><img src="assets/concert-punk.jpg" alt="Музыканты на клубной сцене, стилизованное изображение" loading="lazy" onerror="this.remove(); this.parentElement.classList.add('img-fallback')"></div><div class="venue-text"><h3>КОСМОНАВТ</h3><p>Клуб на Бронницкой, известный андеграундными и тяжёлыми концертами.</p></div></article>
+          <article class="venue-card reveal"><div class="venue-image"><img src="assets/concert-punk.jpg" alt="Вокалист у микрофона, стилизованное изображение" loading="lazy" onerror="this.remove(); this.parentElement.classList.add('img-fallback')"></div><div class="venue-text"><h3>SOUND</h3><p>Музыкальное пространство, ориентированное на независимую сцену и новые имена.</p></div></article>
+          <article class="venue-card reveal"><div class="venue-image"><img src="assets/concert-rave.jpg" alt="Толпа на концерте под светом, стилизованное изображение" loading="lazy" onerror="this.remove(); this.parentElement.classList.add('img-fallback')"></div><div class="venue-text"><h3>ЛАСТОЧКА</h3><p>Музыкальная площадка на Петроградской стороне с электрической атмосферой.</p></div></article>
+        </div>
+        <p class="catalog-note">* Описания площадок носят общий характер; актуальный статус и расписание проверяйте на официальных ресурсах.</p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container about-layout">
+        <div class="about-visual reveal">
+          <img src="assets/concert-rave.jpg" alt="Толпа на музыкальном фестивале" onerror="this.style.display='none'">
+          <div class="about-stamp">SPB<br>UNDERGROUND<br>SCENE</div>
+        </div>
+        <div class="about-copy reveal">
+          <div class="section-number">05 / WHO WE ARE</div>
+          <h2>MORE THAN MUSIC.<br><span>IT'S A CULTURE.</span></h2>
+          <p>UNDERGROUND SPB — независимая цифровая афиша музыкальной жизни Санкт-Петербурга. Мы объединяем разные направления альтернативной культуры: от громких металкор-концертов и панк-выступлений до ночных рейвов и эмоционального рэпа.</p>
+          <p>Наша цель — сделать поиск музыкальных событий проще и помочь слушателям открывать новые имена, находить интересные мероприятия и быть частью музыкальной культуры города.</p>
+          <div class="about-signature">INDEPENDENT MUSIC CULTURE / SAINT PETERSBURG</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><div class="section-number">06 / GET IN TOUCH</div><h2>CONTACTS</h2></div>
+          <p>Раздел контактов проекта. Прямые каналы связи пока не подключены — ниже честный статус.</p>
+        </div>
+        <div class="contacts-grid">
+          <div class="contact-card reveal">
+            <h3>ПОЧТА И СОЦСЕТИ</h3>
+            <p>Адрес электронной почты и ссылки на соцсети будут опубликованы после подключения реальных каналов связи. Сейчас проект находится в демонстрационном статусе.</p>
+          </div>
+          <div class="contact-card reveal">
+            <h3>СООБЩИТЬ ОБ ОШИБКЕ</h3>
+            <p>Если вы заметили неточность в карточке мероприятия, откройте её через кнопку «Подробнее» и воспользуйтесь формой «Сообщить об ошибке» — она подготовит текст сообщения для ручной отправки.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand"><a class="logo" href="#top">UNDERGROUND<span>.</span>SPB</a><p>Твоя музыка. Твой город. Твой андеграунд.</p></div>
+        <nav class="footer-links" aria-label="Навигация в подвале">
+          <a href="#events">EVENTS</a><a href="#artists">ARTISTS</a><a href="#genres">GENRES</a><a href="#venues">VENUES</a><a href="#about">ABOUT</a><a href="#contacts">CONTACTS</a>
+        </nav>
+        <div class="footer-social">
+          <span class="eyebrow">FOLLOW THE SCENE</span>
+          <p class="footer-social-note">Официальные страницы проекта в соцсетях появятся здесь после их создания. Сейчас ссылок нет — мы не публикуем чужие или фиктивные адреса.</p>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year"></span> UNDERGROUND SPB</span><span>INDEPENDENT MUSIC CULTURE / SAINT PETERSBURG</span><a href="#top">BACK TO TOP ↑</a></div>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <div>
+          <div class="demo-line">DEMO EVENT</div>
+          <h3 id="modalTitle"></h3>
+        </div>
+        <button class="modal-close" id="modalClose" type="button" aria-label="Закрыть окно">×</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" id="modalFav" type="button"></button>
+        <button class="btn btn-ghost" id="modalShare" type="button">ПОДЕЛИТЬСЯ</button>
+        <button class="btn btn-ghost" id="modalReportBtn" type="button">СООБЩИТЬ ОБ ОШИБКЕ</button>
+      </div>
+      <div class="report-box" id="reportBox" hidden>
+        <p>Прямая отправка на сервер не настроена. Ниже подготовлено сообщение об ошибке — скопируйте его и отправьте организаторам вручную.</p>
+        <label for="reportText" class="sr-only" hidden>Текст сообщения об ошибке</label>
+        <textarea id="reportText" rows="5"></textarea>
+        <button class="btn btn-outline" id="copyReport" type="button">СКОПИРОВАТЬ СООБЩЕНИЕ</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // Демонстрационные данные. Все даты и события ниже являются макетными.
+    // price: null — стоимость не подтверждена; url: null — ссылки на билеты нет.
+    // Структура готова к подключению реальных мероприятий (поля price/url/description).
+    const demoEvents = [
+      { id: 1, title: "RED SIGNAL", artist: "DEMO LINEUP", genre: "RAVE", date: "2026-11-14", dateLabel: "14 NOV 2026", time: "21:00 (DEMO)", venue: "DEMO CLUB / SPB", age: "18+", price: null, url: null, description: "Демонстрационная карточка рейв-вечеринки. Используется для проверки афиши и не является реальным анонсом.", image: "assets/concert-rave.jpg" },
+      { id: 2, title: "NOISE ATTACK", artist: "DEMO PUNK SHOW", genre: "PUNK", date: "2026-11-21", dateLabel: "21 NOV 2026", time: "19:00 (DEMO)", venue: "DEMO SPACE / SPB", age: "16+", price: null, url: null, description: "Демонстрационная карточка панк-концерта. Используется для проверки афиши и не является реальным анонсом.", image: "assets/concert-punk.jpg" },
+      { id: 3, title: "BREAK THE SILENCE", artist: "DEMO HEAVY LINEUP", genre: "METALCORE", date: "2026-12-05", dateLabel: "05 DEC 2026", time: "20:00 (DEMO)", venue: "DEMO HALL / SPB", age: "16+", price: null, url: null, description: "Демонстрационная карточка тяжёлого концерта. Используется для проверки афиши и не является реальным анонсом.", image: "assets/concert-metal.jpg" },
+      { id: 4, title: "AFTER DARK", artist: "DEMO RAP SESSION", genre: "LYRICAL / EMO RAP", date: "2026-12-12", dateLabel: "12 DEC 2026", time: "19:30 (DEMO)", venue: "DEMO STAGE / SPB", age: "16+", price: null, url: null, description: "Демонстрационная карточка рэп-вечера. Используется для проверки афиши и не является реальным анонсом.", image: "assets/concert-punk.jpg" },
+      { id: 5, title: "STATIC DREAMS", artist: "DEMO ALT PROJECTS", genre: "ALTERNATIVE", date: "2027-01-16", dateLabel: "16 JAN 2027", time: "19:00 (DEMO)", venue: "DEMO VENUE / SPB", age: "16+", price: null, url: null, description: "Демонстрационная карточка альтернативного концерта. Используется для проверки афиши и не является реальным анонсом.", image: "assets/concert-metal.jpg" },
+      { id: 6, title: "BASS DISTRICT", artist: "DEMO RAVE CREW", genre: "RAVE", date: "2027-01-30", dateLabel: "30 JAN 2027", time: "22:00 (DEMO)", venue: "DEMO WAREHOUSE / SPB", age: "18+", price: null, url: null, description: "Демонстрационная карточка рейва на складе. Используется для проверки афиши и не является реальным анонсом.", image: "assets/concert-rave.jpg" }
+    ];
+
+    const eventsGrid = document.getElementById("eventsGrid");
+    const searchInput = document.getElementById("eventSearch");
+    const genreSelect = document.getElementById("genreSelect");
+    const ageSelect = document.getElementById("ageSelect");
+    const dateFrom = document.getElementById("dateFrom");
+    const dateTo = document.getElementById("dateTo");
+    const venueSelect = document.getElementById("venueSelect");
+    const artistSelect = document.getElementById("artistSelect");
+    const priceSelect = document.getElementById("priceSelect");
+    const sortSelect = document.getElementById("sortSelect");
+    const emptyState = document.getElementById("emptyState");
+    const chips = [...document.querySelectorAll(".chip[data-genre]")];
+    const sortChips = [...document.querySelectorAll(".sort-chip")];
+    const resultsCount = document.getElementById("resultsCount");
+    const toastEl = document.getElementById("toast");
+    let toastTimer = null;
+
+    // --- Утилиты ---
+    function el(tag, className, text) {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text != null) node.textContent = text;
+      return node;
+    }
+    function norm(value) {
+      return String(value == null ? "" : value).trim().toLowerCase();
+    }
+    // Безопасное изображение: разрешены только https-ссылки на проверенный домен
+    const IMAGE_URL_RE = /^https:\/\/images\.unsplash\.com\/[\w\-./?=&%]+$/i;
+    function safeImage(src) {
+      return typeof src === "string" && IMAGE_URL_RE.test(src) ? src : "";
+    }
+    // Безопасная внешняя ссылка: только https
+    function safeLink(href) {
+      return typeof href === "string" && /^https:\/\//i.test(href) ? href : "";
+    }
+    function showToast(message) {
+      toastEl.textContent = message;
+      toastEl.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2800);
+    }
+    function smoothScrollTo(sectionId) {
+      const target = document.getElementById(sectionId);
+      if (!target) return;
+      const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      target.scrollIntoView({ behavior: reduced ? "auto" : "smooth" });
+    }
+
+    // --- Избранное (localStorage) ---
+    const FAV_KEY = "uspb-favorites";
+    let favorites = new Set();
+    try {
+      const stored = JSON.parse(localStorage.getItem(FAV_KEY) || "[]");
+      if (Array.isArray(stored)) favorites = new Set(stored.filter(id => Number.isInteger(id)));
+    } catch (e) { favorites = new Set(); }
+    function saveFavorites() {
+      try { localStorage.setItem(FAV_KEY, JSON.stringify([...favorites])); } catch (e) { /* хранилище недоступно */ }
+    }
+    function toggleFavorite(id) {
+      if (favorites.has(id)) {
+        favorites.delete(id);
+        showToast("Удалено из избранного");
+      } else {
+        favorites.add(id);
+        showToast("Добавлено в избранное");
+      }
+      saveFavorites();
+      refreshFavButtons();
+    }
+    function refreshFavButtons() {
+      document.querySelectorAll(".fav-btn[data-id]").forEach(btn => {
+        const faved = favorites.has(Number(btn.dataset.id));
+        btn.textContent = faved ? "♥ В ИЗБРАННОМ" : "♡ В ИЗБРАННОЕ";
+        btn.setAttribute("aria-pressed", String(faved));
+        btn.classList.toggle("faved", faved);
+      });
+      if (currentEvent) {
+        const faved = favorites.has(currentEvent.id);
+        modalFav.textContent = faved ? "♥ В ИЗБРАННОМ" : "♡ В ИЗБРАННОЕ";
+        modalFav.setAttribute("aria-pressed", String(faved));
+        modalFav.classList.toggle("faved", faved);
+      }
+    }
+
+    // --- Построение фильтров-селектов из данных ---
+    function fillSelect(select, values, allLabel) {
+      const allOption = el("option", null, allLabel);
+      allOption.value = "ALL";
+      select.replaceChildren(allOption);
+      values.forEach(value => {
+        const option = el("option", null, value);
+        option.value = value;
+        select.appendChild(option);
+      });
+    }
+    fillSelect(venueSelect, [...new Set(demoEvents.map(ev => ev.venue))].sort(), "Все площадки");
+    fillSelect(artistSelect, [...new Set(demoEvents.map(ev => ev.artist))].sort(), "Все исполнители");
+
+    // --- Карточка мероприятия (безопасное построение DOM) ---
+    function buildEventCard(ev) {
+      const card = el("article", "event-card");
+
+      const poster = el("div", "event-poster");
+      const img = el("img");
+      img.loading = "lazy";
+      img.alt = "Демонстрационный постер " + ev.title;
+      const src = safeImage(ev.image);
+      if (src) {
+        img.src = src;
+        img.onerror = () => { img.remove(); poster.classList.add("img-fallback"); };
+      } else {
+        poster.classList.add("img-fallback");
+      }
+      const badge = el("div", "event-date-badge");
+      const parts = ev.dateLabel.split(" ");
+      badge.append(el("span", "d", parts[0] || ""), el("span", "m", (parts[1] || "") + " " + (parts[2] || "")));
+      poster.append(img, badge, el("span", "demo-tag", "DEMO EVENT"), el("span", "poster-index", String(ev.id).padStart(2, "0")));
+
+      const body = el("div", "event-body");
+      body.appendChild(el("div", "event-genre", ev.genre));
+      body.appendChild(el("h3", null, ev.title));
+
+      const artist = el("p", "event-artist");
+      artist.append(el("span", null, "Исполнитель: "), el("strong", null, ev.artist));
+      body.appendChild(artist);
+
+      const venue = el("p", "event-venue");
+      venue.append(el("span", "lbl", "Площадка:"), el("span", null, ev.venue));
+      body.appendChild(venue);
+
+      const chipsRow = el("div", "event-chips");
+      chipsRow.append(el("span", "event-chip", "◷ " + ev.dateLabel), el("span", "event-chip", "◴ " + ev.time), el("span", "event-chip", "＋ " + ev.age));
+      body.appendChild(chipsRow);
+
+      body.appendChild(ev.price != null
+        ? el("p", "event-price known", "Цена: " + ev.price)
+        : el("p", "event-price none", "Цена не указана"));
+
+      const actions = el("div", "event-actions");
+      const detailsBtn = el("button", "btn btn-outline details-btn", "ПОДРОБНЕЕ ↗");
+      detailsBtn.type = "button";
+      detailsBtn.dataset.id = String(ev.id);
+      const spacer = el("span", "spacer");
+      const favBtn = el("button", "btn btn-ghost fav-btn", "");
+      favBtn.type = "button";
+      favBtn.dataset.id = String(ev.id);
+      const shareBtn = el("button", "btn btn-ghost share-btn", "⇪");
+      shareBtn.type = "button";
+      shareBtn.dataset.id = String(ev.id);
+      shareBtn.setAttribute("aria-label", "Поделиться мероприятием " + ev.title);
+      shareBtn.title = "Поделиться";
+      actions.append(detailsBtn, spacer, favBtn, shareBtn);
+      body.appendChild(actions);
+
+      card.append(poster, body);
+      return card;
+    }
+
+    // --- Рендер с фильтрацией и сортировкой ---
+    function renderEvents() {
+      const query = norm(searchInput.value);
+      const genre = genreSelect.value;
+      const age = ageSelect.value;
+      const venue = venueSelect.value;
+      const artist = artistSelect.value;
+      const priceMode = priceSelect.value;
+      const from = dateFrom.value;
+      const to = dateTo.value;
+      const sort = sortSelect.value;
+
+      let filtered = demoEvents.filter(ev => {
+        // Поиск: название, исполнитель, площадка, жанр, дата, возраст
+        const haystack = norm([ev.title, ev.artist, ev.venue, ev.genre, ev.date, ev.dateLabel, ev.age].join(" "));
+        const matchesText = haystack.includes(query);
+        const matchesGenre = genre === "ALL" || ev.genre === genre;
+        const matchesAge = age === "ALL" || ev.age === age;
+        const matchesVenue = venue === "ALL" || ev.venue === venue;
+        const matchesArtist = artist === "ALL" || ev.artist === artist;
+        const matchesPrice = priceMode === "ANY" || (priceMode === "KNOWN" ? ev.price != null : ev.price == null);
+        const matchesFrom = !from || ev.date >= from;
+        const matchesTo = !to || ev.date <= to;
+        return matchesText && matchesGenre && matchesAge && matchesVenue && matchesArtist && matchesPrice && matchesFrom && matchesTo;
+      });
+
+      if (sort === "soon") filtered.sort((a, b) => a.date.localeCompare(b.date));
+      if (sort === "late") filtered.sort((a, b) => b.date.localeCompare(a.date));
+      if (sort === "name") filtered.sort((a, b) => a.title.localeCompare(b.title, "ru"));
+
+      eventsGrid.replaceChildren(...filtered.map(buildEventCard));
+      emptyState.classList.toggle("show", filtered.length === 0);
+      chips.forEach(chip => chip.classList.toggle("active", chip.dataset.genre === genre));
+      sortChips.forEach(chip => chip.classList.toggle("active", chip.dataset.sort === sort));
+      resultsCount.replaceChildren(
+        document.createTextNode("Найдено: "),
+        el("b", null, String(filtered.length)),
+        document.createTextNode(" из " + demoEvents.length)
+      );
+      refreshFavButtons();
+    }
+
+    // Статические счётчики событий по жанрам на чипах фильтра
+    function updateChipCounts() {
+      chips.forEach(chip => {
+        if (!chip.querySelector(".chip-count")) {
+          const total = chip.dataset.genre === "ALL"
+            ? demoEvents.length
+            : demoEvents.filter(ev => ev.genre === chip.dataset.genre).length;
+          chip.appendChild(el("span", "chip-count", String(total)));
+        }
+      });
+    }
+
+    // Повторный клик по активному жанру возвращает фильтр на ALL
+    function setGenre(genre) {
+      genreSelect.value = (genreSelect.value === genre && genre !== "ALL") ? "ALL" : genre;
+      renderEvents();
+    }
+    function setSort(sort) {
+      sortSelect.value = sort;
+      renderEvents();
+    }
+    function resetFilters() {
+      searchInput.value = "";
+      genreSelect.value = "ALL";
+      ageSelect.value = "ALL";
+      dateFrom.value = "";
+      dateTo.value = "";
+      venueSelect.value = "ALL";
+      artistSelect.value = "ALL";
+      priceSelect.value = "ANY";
+      sortSelect.value = "soon";
+      renderEvents();
+    }
+
+    searchInput.addEventListener("input", renderEvents);
+    genreSelect.addEventListener("change", renderEvents);
+    ageSelect.addEventListener("change", renderEvents);
+    dateFrom.addEventListener("change", renderEvents);
+    dateTo.addEventListener("change", renderEvents);
+    venueSelect.addEventListener("change", renderEvents);
+    artistSelect.addEventListener("change", renderEvents);
+    priceSelect.addEventListener("change", renderEvents);
+    sortSelect.addEventListener("change", renderEvents);
+    document.getElementById("resetFilters").addEventListener("click", resetFilters);
+    document.getElementById("emptyReset").addEventListener("click", resetFilters);
+    chips.forEach(chip => chip.addEventListener("click", () => setGenre(chip.dataset.genre)));
+    sortChips.forEach(chip => chip.addEventListener("click", () => setSort(chip.dataset.sort)));
+    // Карточки раздела GENRES применяют фильтр и прокручивают к событиям
+    document.querySelectorAll(".genre-card").forEach(card => card.addEventListener("click", () => {
+      setGenre(card.dataset.genre);
+      smoothScrollTo("events");
+    }));
+
+    // Делегирование действий в сетке карточек (один обработчик)
+    eventsGrid.addEventListener("click", event => {
+      const button = event.target.closest("button");
+      if (!button) return;
+      const ev = demoEvents.find(entry => entry.id === Number(button.dataset.id));
+      if (!ev) return;
+      if (button.classList.contains("details-btn")) openModal(ev);
+      else if (button.classList.contains("fav-btn")) toggleFavorite(ev.id);
+      else if (button.classList.contains("share-btn")) shareEvent(ev);
+    });
+
+    // --- Модальное окно ---
+    const modalOverlay = document.getElementById("modalOverlay");
+    const modalClose = document.getElementById("modalClose");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalBody = document.getElementById("modalBody");
+    const modalFav = document.getElementById("modalFav");
+    const modalShare = document.getElementById("modalShare");
+    const modalReportBtn = document.getElementById("modalReportBtn");
+    const reportBox = document.getElementById("reportBox");
+    const reportText = document.getElementById("reportText");
+    const copyReport = document.getElementById("copyReport");
+    let currentEvent = null;
+    let lastFocused = null;
+
+    function openModal(ev) {
+      currentEvent = ev;
+      modalTitle.textContent = ev.title;
+      modalBody.replaceChildren();
+      const rows = [
+        ["Исполнитель", ev.artist],
+        ["Жанр", ev.genre],
+        ["Дата и время", ev.dateLabel + ", " + ev.time],
+        ["Площадка", ev.venue],
+        ["Возраст", ev.age],
+        ["Стоимость", ev.price != null ? String(ev.price) : "Не указана"]
+      ];
+      rows.forEach(([term, value]) => {
+        const row = el("div", "modal-row");
+        row.append(el("span", "term", term), el("span", "value", value));
+        modalBody.appendChild(row);
+      });
+      modalBody.appendChild(el("p", "modal-desc", ev.description));
+      const link = safeLink(ev.url);
+      if (link) {
+        const a = el("a", "btn btn-outline", "КУПИТЬ БИЛЕТ ↗");
+        a.href = link;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        modalBody.appendChild(a);
+      } else {
+        modalBody.appendChild(el("p", "modal-note", "Ссылка на покупку билетов не предоставлена. Это демонстрационное событие (DEMO EVENT): даты и площадка — макетные данные."));
+      }
+      reportBox.hidden = true;
+      lastFocused = document.activeElement;
+      modalOverlay.classList.add("open");
+      document.body.style.overflow = "hidden";
+      modalClose.focus();
+      refreshFavButtons();
+    }
+
+    function closeModal() {
+      modalOverlay.classList.remove("open");
+      document.body.style.overflow = "";
+      currentEvent = null;
+      if (lastFocused && typeof lastFocused.focus === "function") lastFocused.focus();
+    }
+
+    modalClose.addEventListener("click", closeModal);
+    modalOverlay.addEventListener("click", event => {
+      if (event.target === modalOverlay) closeModal();
+    });
+    modalFav.addEventListener("click", () => {
+      if (currentEvent) toggleFavorite(currentEvent.id);
+    });
+    modalShare.addEventListener("click", () => {
+      if (currentEvent) shareEvent(currentEvent);
+    });
+    modalReportBtn.addEventListener("click", () => {
+      if (!currentEvent) return;
+      reportText.value = "Ошибка в информации о мероприятии.\n\nСобытие: " + currentEvent.title +
+        "\nИсполнитель: " + currentEvent.artist +
+        "\nДата: " + currentEvent.dateLabel +
+        "\nПлощадка: " + currentEvent.venue +
+        "\n\nОписание проблемы: ";
+      reportBox.hidden = false;
+      reportText.focus();
+    });
+    copyReport.addEventListener("click", async () => {
+      const ok = await copyText(reportText.value);
+      showToast(ok ? "Сообщение скопировано в буфер обмена" : "Не удалось скопировать — выделите текст вручную");
+    });
+
+    // Простая ловушка фокуса внутри модального окна
+    modalOverlay.addEventListener("keydown", event => {
+      if (event.key !== "Tab") return;
+      const focusable = [...modalOverlay.querySelectorAll("button, a[href], textarea, input, select, [tabindex]:not([tabindex='-1'])")]
+        .filter(node => node.offsetParent !== null || node === document.activeElement);
+      if (focusable.length === 0) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    });
+
+    // --- Поделиться: Web Share API с резервным копированием через Clipboard API ---
+    async function copyText(text) {
+      try {
+        await navigator.clipboard.writeText(text);
+        return true;
+      } catch (e) {
+        return false;
+      }
+    }
+    async function shareEvent(ev) {
+      const url = window.location.href.split("#")[0] + "#events";
+      const text = ev.title + " — " + ev.dateLabel + ", " + ev.venue + " (DEMO EVENT) — UNDERGROUND SPB";
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: ev.title, text: text, url: url });
+        } catch (e) { /* пользователь отменил отправку */ }
+        return;
+      }
+      const ok = await copyText(text + " " + url);
+      showToast(ok ? "Ссылка скопирована в буфер обмена" : "Не удалось скопировать ссылку");
+    }
+
+    // --- Мобильная навигация ---
+    const menuToggle = document.getElementById("menuToggle");
+    const mainNav = document.getElementById("mainNav");
+    const navClose = document.getElementById("navClose");
+    function openMenu() {
+      mainNav.classList.add("open");
+      menuToggle.setAttribute("aria-expanded", "true");
+      menuToggle.textContent = "×";
+      navClose.focus();
+    }
+    function closeMenu() {
+      mainNav.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.textContent = "☰";
+    }
+    menuToggle.addEventListener("click", () => {
+      if (mainNav.classList.contains("open")) closeMenu(); else openMenu();
+    });
+    navClose.addEventListener("click", () => {
+      closeMenu();
+      menuToggle.focus();
+    });
+    mainNav.querySelectorAll("a").forEach(link => link.addEventListener("click", closeMenu));
+
+    // Глобальный Escape: сначала модальное окно, затем мобильное меню
+    document.addEventListener("keydown", event => {
+      if (event.key !== "Escape") return;
+      if (modalOverlay.classList.contains("open")) {
+        closeModal();
+      } else if (mainNav.classList.contains("open")) {
+        closeMenu();
+        menuToggle.focus();
+      }
+    });
+
+    // Активный раздел навигации при прокрутке
+    const navLinks = [...document.querySelectorAll('.nav-links a[href^="#"]')];
+    const navMap = new Map(navLinks.map(link => [link.getAttribute("href").slice(1), link]));
+    if ("IntersectionObserver" in window) {
+      const sectionObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          navLinks.forEach(link => link.classList.remove("active"));
+          const link = navMap.get(entry.target.id);
+          if (link) link.classList.add("active");
+        });
+      }, { rootMargin: "-40% 0px -55% 0px" });
+      ["events", "genres", "artists", "venues", "about", "contacts"].forEach(id => {
+        const section = document.getElementById(id);
+        if (section) sectionObserver.observe(section);
+      });
+    }
+
+    // Компактный блок ближайших событий в Hero
+    function renderHeroUpcoming() {
+      const row = document.getElementById("heroUpcomingRow");
+      const soonest = [...demoEvents].sort((a, b) => a.date.localeCompare(b.date)).slice(0, 3);
+      soonest.forEach(ev => {
+        const pill = el("a", "upcoming-pill");
+        pill.href = "#events";
+        pill.append(
+          el("span", "pill-date", ev.dateLabel),
+          el("b", null, ev.title),
+          el("span", null, ev.venue)
+        );
+        row.appendChild(pill);
+      });
+    }
+
+    // Изменение шапки при прокрутке
+    const header = document.querySelector(".site-header");
+    const updateHeader = () => header.classList.toggle("scrolled", window.scrollY > 30);
+    window.addEventListener("scroll", updateHeader, { passive: true });
+    updateHeader();
+
+    // Появление секций при прокрутке с поддержкой reduced motion
+    if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll(".reveal").forEach(element => observer.observe(element));
+    } else {
+      document.querySelectorAll(".reveal").forEach(element => element.classList.add("visible"));
+    }
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+    renderHeroUpcoming();
+    updateChipCounts();
+    renderEvents();
+  </script>
+</body>
+</html>
