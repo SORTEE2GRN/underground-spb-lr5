@@ -4,26 +4,27 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#080808">
-  <meta property="og:locale" content="ru_RU">
-  <meta name="theme-color" content="#080808">
-  <meta name="description" content="UNDERGROUND SPB — учебный прототип музыкальной афиши альтернативной сцены Санкт-Петербурга. Демонстрационные события, жанровые фильтры и каталог площадок.">
-  <title>UNDERGROUND SPB — концерты, рейвы и фестивали в Санкт-Петербурге</title>
+  <meta name="author" content="UNDERGROUND SPB">
+  <meta name="description" content="Демонстрационная афиша альтернативной сцены Санкт-Петербурга: рок, панк, металкор, рейв и рэп. Ищите события по жанрам, датам, площадкам и артистам.">
+  <title>UNDERGROUND SPB — концерты и рейвы в Санкт-Петербурге</title>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="UNDERGROUND SPB">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:title" content="UNDERGROUND SPB — концерты, рейвы и фестивали в Санкт-Петербурге">
-  <meta property="og:description" content="Независимая афиша альтернативной сцены Санкт-Петербурга: находите концерты, рейвы и фестивали по жанрам, площадкам и датам.">
+  <meta property="og:title" content="UNDERGROUND SPB — концерты и рейвы в Санкт-Петербурге">
+  <meta property="og:description" content="Демонстрационная афиша альтернативной сцены Санкт-Петербурга: ищите события по жанрам, датам, площадкам и артистам.">
   <meta property="og:image" content="assets/concert-rave.jpg">
+  <meta property="og:image:alt" content="Концертная сцена под светом прожекторов">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="UNDERGROUND SPB — концерты, рейвы и фестивали в Санкт-Петербурге">
-  <meta name="twitter:description" content="Независимая афиша альтернативной сцены Санкт-Петербурга: концерты, рейвы, фестивали.">
+  <meta name="twitter:title" content="UNDERGROUND SPB — концерты и рейвы в Санкт-Петербурге">
+  <meta name="twitter:description" content="Демонстрационная афиша альтернативной сцены Санкт-Петербурга: события по жанрам, датам, площадкам и артистам.">
   <meta name="twitter:image" content="assets/concert-rave.jpg">
+  <meta name="twitter:image:alt" content="Концертная сцена под светом прожекторов">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "UNDERGROUND SPB",
-    "description": "Независимая цифровая афиша альтернативной музыкальной сцены Санкт-Петербурга: концерты, рейвы, фестивали, каталог артистов и площадок.",
+    "description": "Учебный прототип афиши альтернативной музыкальной сцены Санкт-Петербурга с демонстрационными событиями, каталогом артистов и площадок.",
     "areaServed": "Санкт-Петербург"
   }
   </script>
@@ -65,7 +66,7 @@
     button, input, select, textarea { font: inherit; }
     button, a { -webkit-tap-highlight-color: transparent; }
     button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
-      outline: 2px solid var(--red); outline-offset: 4px;
+      outline: 2px solid #ff7b85; outline-offset: 4px;
     }
     .container { width: min(var(--max), calc(100% - 48px)); margin-inline: auto; }
     .skip-link { position: fixed; z-index: 1000; top: 10px; left: 10px; padding: 12px 16px; background: var(--red); color: #fff; transform: translateY(-160%); transition: transform .2s; }
@@ -239,10 +240,10 @@
     .sort-chips .nav-sub { color: var(--muted-2); font-weight: 600; letter-spacing: .04em; text-transform: none; }
     .events-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
     /* Карточка мероприятия */
-    .event-card { min-width: 0; display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--line); transition: transform .25s, border-color .25s; }
-    .event-card:hover { transform: translateY(-5px); border-color: rgba(227,38,54,.7); }
-    .event-poster { position: relative; height: 205px; overflow: hidden; background: #262626; }
-    .event-poster img { width: 100%; height: 100%; object-fit: cover; display: block; filter: saturate(.65); transition: transform .5s; }
+    .event-card { min-width: 0; display: flex; flex-direction: column; background: linear-gradient(160deg, #1d1d1d, #121212); border: 1px solid var(--line); transition: transform .25s, border-color .25s, box-shadow .25s; }
+    .event-card:hover, .event-card:focus-within { transform: translateY(-4px); border-color: rgba(255,106,117,.8); box-shadow: 0 14px 34px rgba(0,0,0,.32); }
+    .event-poster { position: relative; height: clamp(180px, 17vw, 230px); overflow: hidden; background: #262626; }
+    .event-poster img { width: 100%; height: 100%; object-fit: cover; display: block; filter: saturate(.78); transition: transform .5s; }
     .event-card:hover .event-poster img { transform: scale(1.05); }
     .event-poster::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,.68), transparent 65%); pointer-events: none; }
     .event-date-badge {
@@ -264,10 +265,10 @@
     .event-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 11px; }
     .event-chip { padding: 4px 9px; border: 1px solid #454545; font-size: var(--fs-xs); color: #e3e3e3; }
     .event-price { margin-top: 11px; font-size: var(--fs-sm); font-weight: 800; letter-spacing: .04em; }
-    .event-price.known { color: var(--red); }
+    .event-price.known { color: #ff6a75; }
     .event-price.none { color: var(--muted-2); font-weight: 600; }
     .event-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 15px; border-top: 1px solid var(--line); }
-    .event-actions .btn { min-height: 38px; padding: 0 13px; font-size: 10px; }
+    .event-actions .btn { min-height: 44px; padding: 0 13px; font-size: 10px; }
     .event-actions .spacer { flex: 1; }
     .empty-state { display: none; padding: 55px 20px; border: 1px dashed #444; color: #bbb; text-align: center; }
     .empty-state.show { display: block; }
@@ -400,14 +401,17 @@
       .modal { width: 100%; max-height: 92vh; }
       .modal-overlay { padding: 10px; }
       .hero { min-height: 760px; min-height: 94svh; }
-      .hero h1 { font-size: clamp(68px, 18vw, 115px); }
+      .hero h1 { font-size: clamp(44px, 14vw, 92px); }
       .hero-meta { margin-top: 36px; gap: 22px; }
       .scroll-cue { display: none; }
       .filters { grid-template-columns: 1fr; }
       .field-wide, .filter-actions { grid-column: auto; }
       .filter-actions .btn { width: 100%; }
       .events-grid { grid-template-columns: 1fr; }
-      .event-poster { height: 220px; }
+      .event-poster { height: clamp(200px, 55vw, 280px); }
+      .event-actions .spacer { display: none; }
+      .event-actions .btn { flex: 1 1 130px; }
+      .chip { min-height: 44px; }
       .results-bar { flex-direction: column; align-items: stretch; }
       .sort-chips { gap: 6px; }
       .chip { padding: 9px 12px; }
@@ -427,7 +431,7 @@
       .genres-grid, .artists-grid, .venues-grid { grid-template-columns: 1fr; }
       .artist-card { min-height: 250px; }
       .hero-actions .btn { width: 100%; }
-      .event-actions .btn { flex: 1; }
+      .event-actions .btn { flex-basis: 100%; }
       .upcoming-pill { width: 100%; flex-wrap: wrap; }
       .chip { padding: 10px 12px; }
       .sort-chips { width: 100%; }
@@ -517,19 +521,19 @@
           <div class="filter-actions"><button class="btn btn-outline" id="resetFilters" type="button">СБРОСИТЬ ФИЛЬТРЫ ↺</button></div>
         </div>
         <div class="genre-chips reveal" aria-label="Быстрый фильтр по жанру">
-          <button class="chip active" data-genre="ALL" type="button">ВСЕ</button>
-          <button class="chip" data-genre="RAVE" type="button">RAVE</button>
-          <button class="chip" data-genre="PUNK" type="button">PUNK</button>
-          <button class="chip" data-genre="METALCORE" type="button">METALCORE</button>
-          <button class="chip" data-genre="LYRICAL / EMO RAP" type="button">LYRICAL / EMO RAP</button>
-          <button class="chip" data-genre="ALTERNATIVE" type="button">ALTERNATIVE</button>
+          <button class="chip active" data-genre="ALL" type="button" aria-pressed="true">ВСЕ</button>
+          <button class="chip" data-genre="RAVE" type="button" aria-pressed="false">RAVE</button>
+          <button class="chip" data-genre="PUNK" type="button" aria-pressed="false">PUNK</button>
+          <button class="chip" data-genre="METALCORE" type="button" aria-pressed="false">METALCORE</button>
+          <button class="chip" data-genre="LYRICAL / EMO RAP" type="button" aria-pressed="false">LYRICAL / EMO RAP</button>
+          <button class="chip" data-genre="ALTERNATIVE" type="button" aria-pressed="false">ALTERNATIVE</button>
         </div>
         <div class="results-bar reveal" aria-label="Сортировка и количество найденных событий">
           <div class="results-count" id="resultsCount" aria-live="polite"></div>
           <div class="sort-chips" role="group" aria-label="Сортировка мероприятий">
-            <button class="chip sort-chip" data-sort="soon" type="button">SOONEST <span class="nav-sub">ближайшие</span></button>
-            <button class="chip sort-chip" data-sort="late" type="button">LATEST <span class="nav-sub">поздние</span></button>
-            <button class="chip sort-chip" data-sort="name" type="button">A–Z <span class="nav-sub">по алфавиту</span></button>
+            <button class="chip sort-chip" data-sort="soon" type="button" aria-pressed="true">SOONEST <span class="nav-sub">ближайшие</span></button>
+            <button class="chip sort-chip" data-sort="late" type="button" aria-pressed="false">LATEST <span class="nav-sub">поздние</span></button>
+            <button class="chip sort-chip" data-sort="name" type="button" aria-pressed="false">A–Z <span class="nav-sub">по алфавиту</span></button>
           </div>
         </div>
         <div class="events-grid" id="eventsGrid" aria-live="polite"></div>
@@ -724,10 +728,10 @@
     function norm(value) {
       return String(value == null ? "" : value).trim().toLowerCase();
     }
-    // Безопасное изображение: разрешены только https-ссылки на проверенный домен
-    const IMAGE_URL_RE = /^https:\/\/images\.unsplash\.com\/[\w\-./?=&%]+$/i;
+    // Разрешены только локальные постеры из каталога assets.
+    const LOCAL_EVENT_IMAGE_RE = /^assets\/concert-(?:rave|punk|metal)\.jpg$/;
     function safeImage(src) {
-      return typeof src === "string" && IMAGE_URL_RE.test(src) ? src : "";
+      return typeof src === "string" && LOCAL_EVENT_IMAGE_RE.test(src) ? src : "";
     }
     // Безопасная внешняя ссылка: только https
     function safeLink(href) {
@@ -772,6 +776,7 @@
         const faved = favorites.has(Number(btn.dataset.id));
         btn.textContent = faved ? "♥ В ИЗБРАННОМ" : "♡ В ИЗБРАННОЕ";
         btn.setAttribute("aria-pressed", String(faved));
+        btn.setAttribute("aria-label", faved ? "Удалить мероприятие из избранного" : "Добавить мероприятие в избранное");
         btn.classList.toggle("faved", faved);
       });
       if (currentEvent) {
@@ -803,6 +808,7 @@
       const poster = el("div", "event-poster");
       const img = el("img");
       img.loading = "lazy";
+      img.decoding = "async";
       img.alt = "Демонстрационный постер " + ev.title;
       const src = safeImage(ev.image);
       if (src) {
@@ -844,6 +850,8 @@
       const favBtn = el("button", "btn btn-ghost fav-btn", "");
       favBtn.type = "button";
       favBtn.dataset.id = String(ev.id);
+      favBtn.setAttribute("aria-pressed", "false");
+      favBtn.setAttribute("aria-label", "Добавить мероприятие в избранное");
       const shareBtn = el("button", "btn btn-ghost share-btn", "⇪");
       shareBtn.type = "button";
       shareBtn.dataset.id = String(ev.id);
@@ -888,8 +896,16 @@
 
       eventsGrid.replaceChildren(...filtered.map(buildEventCard));
       emptyState.classList.toggle("show", filtered.length === 0);
-      chips.forEach(chip => chip.classList.toggle("active", chip.dataset.genre === genre));
-      sortChips.forEach(chip => chip.classList.toggle("active", chip.dataset.sort === sort));
+      chips.forEach(chip => {
+        const active = chip.dataset.genre === genre;
+        chip.classList.toggle("active", active);
+        chip.setAttribute("aria-pressed", String(active));
+      });
+      sortChips.forEach(chip => {
+        const active = chip.dataset.sort === sort;
+        chip.classList.toggle("active", active);
+        chip.setAttribute("aria-pressed", String(active));
+      });
       resultsCount.replaceChildren(
         document.createTextNode("Найдено: "),
         el("b", null, String(filtered.length)),
@@ -1090,12 +1106,14 @@
     function openMenu() {
       mainNav.classList.add("open");
       menuToggle.setAttribute("aria-expanded", "true");
+      menuToggle.setAttribute("aria-label", "Закрыть меню");
       menuToggle.textContent = "×";
       navClose.focus();
     }
     function closeMenu() {
       mainNav.classList.remove("open");
       menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Открыть меню");
       menuToggle.textContent = "☰";
     }
     menuToggle.addEventListener("click", () => {
