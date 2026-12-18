@@ -408,3 +408,17 @@
       *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
       .reveal { opacity: 1; transform: none; }
     }
+
+/* CI/CD update demonstration */
+.hero-cicd-update {
+  display: inline-block;
+  margin: 14px 0 0;
+  padding: 8px 13px;
+  border: 1px solid rgba(227, 38, 54, .7);
+  color: #ff7b85;
+  background: rgba(227, 38, 54, .1);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
